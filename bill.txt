@@ -1,1 +1,3 @@
 Total Amount: 1000
+Discount: 100
+Final Amount: 900
